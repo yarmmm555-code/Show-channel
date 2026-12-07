@@ -1,0 +1,8 @@
+{
+  "name": "HiddenTools",
+  "description": "عرض الأفتار والبانر بحجم كامل + إظهار الرومات المخفية",
+  "authors": [{ "name": "me", "id": "0" }],
+  "main": "index.js",
+  "hash": "8e5f2a6b3c7d9e04f1a2b3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708",
+  "vendetta": { "icon": "ic_image" }
+}
